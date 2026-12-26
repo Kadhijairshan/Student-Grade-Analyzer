@@ -26,7 +26,9 @@ def add_student():
     name = input("What's your name?").strip()
 
     if not name:
+
         print("Stuent name cannot be empty.")
+
         return
     
     try:
@@ -34,11 +36,15 @@ def add_student():
         subject_count = int(input("Enter number of subjects: "))
 
     except ValueError:
+
         print("Please enter a valid number. ")
+
         return
 
     if subject_count <= 0:
+
         print("Number of subject must be greater than zero.")
+
         return
 
     marks = []
@@ -51,10 +57,13 @@ def add_student():
         except ValueError:
 
             print("Invalid mark. Student record was not added.")
+
             return
 
         if marks < 0 or marks > 100:
+
             print("Marks must be between 0 and 100.")
+
             return
 
         marks.append(mark)
@@ -147,7 +156,9 @@ def rank_students():
 def class_statistics():
 
     if not students:
+
         print("No student records exist.")
+        
         return
     
     averages = [student[averages] for student in students]
