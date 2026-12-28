@@ -23,7 +23,7 @@ def calculate_grade(average):
 
 def add_student():
 
-    name = input("What's your name?").strip()
+    name = input("What's your name? ").strip()
 
     if not name:
 
@@ -52,7 +52,7 @@ def add_student():
     for subject_number in range(subject_count):
 
         try:
-            mark = float(input(f"Enter mark for subject{subject_number + 1}"))
+            mark = float(input(f"Enter mark for subject{subject_number + 1}: "))
 
         except ValueError:
 
@@ -60,7 +60,7 @@ def add_student():
 
             return
 
-        if marks < 0 or marks > 100:
+        if mark < 0 or mark > 100:
 
             print("Marks must be between 0 and 100.")
 
@@ -161,7 +161,7 @@ def class_statistics():
 
         return
     
-    averages = [student[averages] for student in students]
+    averages = [student["averages"] for student in students]
 
     class_average = statistics.mean(averages)
 
