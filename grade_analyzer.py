@@ -158,7 +158,7 @@ def class_statistics():
     if not students:
 
         print("No student records exist.")
-        
+
         return
     
     averages = [student[averages] for student in students]
@@ -202,27 +202,27 @@ def main():
 
         choice = input("Enter your choice: ").strip()
 
-        if choice == 1:
+        if choice == "1":
 
             add_student()
 
-        elif choice == 2:
+        elif choice == "2":
 
             display_students()
 
-        elif choice == 3:
+        elif choice == "3":
 
             search_student()
 
-        elif choice == 4:
+        elif choice == "4":
 
             rank_students()  
 
-        elif choice == 5:
+        elif choice == "5":
 
             class_statistics()
 
-        elif choice == 6:
+        elif choice == "6":
 
             print("Application closed.")
 
